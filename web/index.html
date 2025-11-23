@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Edge Detection Viewer</title>
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #1a1a1a;
+        color: #ffffff;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        margin: 0;
+      }
+      h1 {
+        margin-bottom: 20px;
+      }
+      .container {
+        background-color: #2a2a2a;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+        text-align: center;
+      }
+      img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 5px;
+        border: 2px solid #3a3a3a;
+        margin-bottom: 15px;
+      }
+      .stats {
+        display: flex;
+        justify-content: space-around;
+        font-size: 0.9em;
+        color: #aaaaaa;
+      }
+      .stat-item {
+        background: #333;
+        padding: 5px 10px;
+        border-radius: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Edge Detection Viewer</h1>
+      <div id="image-container">
+        <!-- Image will be inserted here -->
+      </div>
+      <div class="stats">
+        <div class="stat-item" id="resolution">Resolution: -</div>
+        <div class="stat-item" id="fps">FPS: -</div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

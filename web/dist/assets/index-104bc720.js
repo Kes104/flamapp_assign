@@ -1,0 +1,6 @@
+(function(){const r=document.createElement("link").relList;if(r&&r.supports&&r.supports("modulepreload"))return;for(const e of document.querySelectorAll('link[rel="modulepreload"]'))i(e);new MutationObserver(e=>{for(const t of e)if(t.type==="childList")for(const o of t.addedNodes)o.tagName==="LINK"&&o.rel==="modulepreload"&&i(o)}).observe(document,{childList:!0,subtree:!0});function n(e){const t={};return e.integrity&&(t.integrity=e.integrity),e.referrerPolicy&&(t.referrerPolicy=e.referrerPolicy),e.crossOrigin==="use-credentials"?t.credentials="include":e.crossOrigin==="anonymous"?t.credentials="omit":t.credentials="same-origin",t}function i(e){if(e.ep)return;e.ep=!0;const t=n(e);fetch(e.href,t)}})();const l="https://placehold.co/600x400/000000/FFF?text=Processed+Frame",s={width:640,height:480,fps:30};document.querySelector("#app").innerHTML=`
+  <div>
+    <h1>Edge Detection Viewer</h1>
+    <p>Waiting for stream...</p>
+  </div>
+`;function d(c,r,n,i){const e=document.getElementById("image-container"),t=document.getElementById("resolution"),o=document.getElementById("fps");e&&(e.innerHTML=`<img src="${c}" alt="Processed Frame" />`),t&&(t.textContent=`Resolution: ${r}x${n}`),o&&(o.textContent=`FPS: ${i}`)}console.log("Initializing Web Viewer...");setTimeout(()=>{console.log("Received frame data"),d(l,s.width,s.height,s.fps)},1e3);
